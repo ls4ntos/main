@@ -1,0 +1,6 @@
+.env
+.withings_tokens.json
+.garmin_tokens.json
+.sync_state.json
+__pycache__/
+*.pyc
